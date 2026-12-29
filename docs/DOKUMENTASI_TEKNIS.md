@@ -1,4 +1,4 @@
-# Dokumentasi Teknis — Tugas Pertemuan 10
+# Dokumentasi Teknis — PHP Kalkulator Umur dan Gaji
 
 Dokumen ini menjelaskan struktur kode, alur pemrosesan data, serta rekomendasi pengembangan lanjutan untuk [`Index.php`](../Index.php).
 

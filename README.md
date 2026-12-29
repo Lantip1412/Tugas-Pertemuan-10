@@ -1,4 +1,4 @@
-# Tugas Pertemuan 10 — Form Input Data & Perhitungan Gaji PHP
+# PHP Kalkulator Umur dan Gaji
 
 Aplikasi web PHP dasar yang memproses input formulir pengguna untuk menghitung **umur secara otomatis** berdasarkan tanggal lahir dan menentukan **besaran gaji** sesuai pilihan jabatan.
 
@@ -39,8 +39,8 @@ Aplikasi web PHP dasar yang memproses input formulir pengguna untuk menghitung *
 ### Opsi 1 — PHP Built-in Server (Paling Cepat)
 
 ```bash
-git clone https://github.com/Lantip1412/Tugas-Pertemuan-10.git
-cd Tugas-Pertemuan-10
+git clone https://github.com/Lantip1412/php-kalkulator-umur-dan-gaji.git
+cd php-kalkulator-umur-dan-gaji
 php -S localhost:8000
 ```
 
@@ -48,9 +48,9 @@ Buka di browser: `http://localhost:8000/Index.php`
 
 ### Opsi 2 — XAMPP / Laragon
 
-1. Salin folder repositori ke `htdocs/Tugas-Pertemuan-10` (XAMPP) atau `www/Tugas-Pertemuan-10` (Laragon).
+1. Salin folder repositori ke `htdocs/php-kalkulator-umur-dan-gaji` (XAMPP) atau `www/php-kalkulator-umur-dan-gaji` (Laragon).
 2. Nyalakan layanan **Apache**.
-3. Akses `http://localhost/Tugas-Pertemuan-10/Index.php`.
+3. Akses `http://localhost/php-kalkulator-umur-dan-gaji/Index.php`.
 
 ## Dokumentasi Tambahan
 
